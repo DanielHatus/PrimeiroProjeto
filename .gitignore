@@ -1,0 +1,52 @@
+# -----------------------------
+# IDEs (IntelliJ, Eclipse, VSCode)
+# -----------------------------
+# IntelliJ IDEA
+/.idea/
+/*.iml
+/out/
+/*.iws
+/.gradle/
+/build/
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+/bin/
+
+# VS Code
+/.vscode/
+
+# -----------------------------
+# Sistema operacional
+# -----------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.nfs*
+
+# -----------------------------
+# Node / Frontend
+# -----------------------------
+/frontend/node_modules/
+/frontend/dist/
+/frontend/build/
+/frontend/.env
+
+# -----------------------------
+# Java / Backend
+# -----------------------------
+/backend/target/
+/backend/*.log
+/backend/.env
